@@ -1,6 +1,6 @@
-# DocuCut Studio
+# DocuCut Studio · 纪录片导演剪辑组
 
-**纪录片导演剪辑组 · Documentary Directing & Editing Team**
+**Documentary Directing & Editing Team**
 
 An agent skill for evidence-grounded documentary editing: research source material, connect story beats, select footage and music, execute a native edit, review the result, and deliver the agreed files.
 
