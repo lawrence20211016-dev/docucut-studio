@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv*/
+.env
+.env.*
+!.env.example
+private/
+media/
+exports/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.oga
+*.prproj
+*.chatcutproject/

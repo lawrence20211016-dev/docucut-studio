@@ -1,0 +1,4 @@
+interface:
+  display_name: "DocuCut Studio · 纪录片导演剪辑组"
+  short_description: "分工审阅原声与画面，串联故事、选镜选曲、原生剪辑并独立审看交付"
+  default_prompt: "请用 $evidence-led-film-study，按当前范围组织素材研究、故事编辑、画面与声音、时间线执行和独立审看，完成可播放成片及约定的工程交付。"
